@@ -7,7 +7,7 @@ The engine has been rewritten since then. The current version, **UniText 3.x**, 
 
 **Evaluating UniText for a project? [Request a free 30-day trial of UniText](https://unity.lightside.media/en/unitext/free-trial).**
 
-[Browse three Unity scenes and their C# scripts](https://github.com/LightSideKittens/UniText-Examples) for typewriter animation, custom tags and IME input. Running them requires UniText 3.x or its trial. They do not run on 1.0.0.
+[Browse 13 interactive Unity scenes and their C# scripts](https://github.com/LightSideKittens/UniText-Examples) for animation, math, multilingual editing, clipboard operations, decals and 3D text. Running them requires UniText 3.52.0 or its trial. They do not run on 1.0.0.
 
 ---
 
