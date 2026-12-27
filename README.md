@@ -3,22 +3,22 @@
 # UniText 1.0 — Early Open-Source Release
 
 This repository holds **UniText 1.0.0**, the first open-source release of UniText, free under MIT.<br>
-The engine has been rewritten since then. The current version, **UniText Folio**, adds SDF and MSDF rendering, variable fonts, effects, rich text editing and much more, so 1.0.0 does not show what UniText can do today.
+The engine has been rewritten since then. The current version, **UniText 3.x**, adds SDF and MSDF rendering, variable fonts, effects, rich text editing and much more, so 1.0.0 does not show what UniText can do today.
 
-**Evaluating UniText for a project? [Request a free 30-day trial of UniText Folio](https://unity.lightside.media/en/unitext/free-trial).**
+**Evaluating UniText for a project? [Request a free 30-day trial of UniText](https://unity.lightside.media/en/unitext/free-trial).**
 
-[Browse the Folio scenes and C# examples](https://github.com/LightSideKittens/UniText-Examples) for typewriter animation, custom tags and IME input. Running them requires Folio or its trial. They do not run on 1.0.0.
+[Browse three Unity scenes and their C# scripts](https://github.com/LightSideKittens/UniText-Examples) for typewriter animation, custom tags and IME input. Running them requires UniText 3.x or its trial. They do not run on 1.0.0.
 
 ---
 
-**[UniText Folio](https://unity.lightside.media/unitext)** — Every language. Any style. No fonts required. Top performance.
+**[UniText](https://unity.lightside.media/unitext)** — [Explore the live WebGL demo](https://unity.lightside.media/en/unitext/demo).
 
-UniText Folio supplies a common text model for labels, input fields, rich editors and virtualized documents in Canvas UI and world space. Capabilities include native emoji, variable and pixel fonts, Font Memory Mapping, rich editing, layered styles and text animation. Modifier, parser, input and decoration extensions compose through the same pipeline. Shared LightSide systems provide reusable infrastructure for authoring and runtime work.
+UniText supplies a common text model for labels, input fields, rich editors and virtualized documents in Canvas UI and world space. Capabilities include native emoji, variable and pixel fonts, Font Memory Mapping, rich editing, layered styles and text animation. Modifier, parser, input and decoration extensions compose through the same pipeline. Shared LightSide systems provide reusable infrastructure for authoring and runtime work.
 
 UniText belongs to the wider LightSide ecosystem. Common implementations include paints, gradients, textures, filters, state, clocks, input, geometry, GPU infrastructure and editor tools. Text, shapes and Lottie use shared shaders, materials and batching. MoveIt animates exposed component and nested layer properties.
 
-<a href="https://unity.lightside.media/unitext/pricing">
-  <img src=".github/assets/folio-cta.svg" alt="UniText Folio" width="340">
+<a href="https://unity.lightside.media/en/unitext">
+  <img src=".github/assets/unitext-cta.svg" alt="UniText" width="340">
 </a>
 
 <sub>Also available on the [Unity Asset Store](https://assetstore.unity.com/packages/tools/gui/unitext-357844).</sub>
@@ -31,7 +31,7 @@ UniText belongs to the wider LightSide ecosystem. Common implementations include
 
 Built on [HarfBuzz](https://harfbuzz.github.io/) — the same shaping engine behind Chrome, Firefox, Adobe InDesign, and Android.
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/LightSideMeowshop/unitext/tree/1.0.0)
+[![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/LightSideKittens/UniText/tree/1.0.0)
 [![Unity](https://img.shields.io/badge/Unity-2021.3+-black?logo=unity)](https://unity.com/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE.md)
 [![Discord](https://img.shields.io/discord/1474286776884396055?color=5865F2&logo=discord&logoColor=white&label=Discord)](https://discord.gg/ynRHp3wRmb)
@@ -64,7 +64,7 @@ Built on [HarfBuzz](https://harfbuzz.github.io/) — the same shaping engine beh
 2. Click **+** > **Add package from git URL...**
 3. Enter:
    ```
-   https://github.com/LightSideMeowshop/unitext.git#1.0.0
+   https://github.com/LightSideKittens/UniText.git#1.0.0
    ```
 
 ## Quick Start
