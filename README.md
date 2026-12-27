@@ -5,7 +5,9 @@
 This repository holds **UniText 1.0.0**, the first open-source release of UniText, free under MIT.<br>
 The engine has been rewritten since then. The current version, **UniText Folio**, adds SDF and MSDF rendering, variable fonts, effects, rich text editing and much more, so 1.0.0 does not show what UniText can do today.
 
-**Evaluating UniText for a project? [Request a free 30-day trial of UniText Folio](https://unity.lightside.media/unitext/pricing).**
+**Evaluating UniText for a project? [Request a free 30-day trial of UniText Folio](https://unity.lightside.media/en/unitext/free-trial).**
+
+[Browse the Folio scenes and C# examples](https://github.com/LightSideKittens/UniText-Examples) for typewriter animation, custom tags and IME input. Running them requires Folio or its trial. They do not run on 1.0.0.
 
 ---
 
